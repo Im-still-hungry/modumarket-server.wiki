@@ -241,7 +241,7 @@ statusCode: 200
 
 ### UPDATE
 
-1. 상품 상세 수정하기 ⇒ UI에 따라 PATCH (  개별로 수정 할 것인지 논의 )
+1. 상품 상세 수정하기 ⇒ UI에 따라 PATCH (  개별로 수정 할 것인지, 한 번에 수정 할 것인지 확정 후 작성 )
 - PUT /product/{productId}
 
 ### DELETE
